@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Mouse Virtual</string>
+    <string name="accessibility_desc">Permite que o mouse virtual execute toques e arrastos na tela onde o cursor estiver.</string>
+</resources>
